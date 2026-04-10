@@ -1,0 +1,16 @@
+# Ignore ML models
+*.pkl
+*.h5
+*.pt
+*.joblib
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+venv/
+
+# OS files
+.DS_Store
